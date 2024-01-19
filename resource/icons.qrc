@@ -1,0 +1,29 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource>
+        <file>./icons/about.png</file>
+        <file>./icons/exit.png</file>
+        <file>./icons/help.png</file>
+        <file>./icons/save.png</file>
+        <file>./icons/saveAs.png</file>
+        <file>./icons/open.png</file>
+        <file>./icons/prefanyi.png</file>
+        <!--        <file>./icons/logo.ico</file>-->
+        <file>./icons/logo_wk.ico</file>
+        <file>./icons/close.png</file>
+        <file>./icons/setting.png</file>
+        <file>./icons/compare_mode.png</file>
+        <file>./icons/toolBar.png</file>
+        <file>./icons/assist.png</file>
+<!--        <file>./icons/multi_question.png</file>-->
+        <file>./icons/compare_mode_checked.png</file>
+        <file>./icons/toolBar_checked.png</file>
+        <file>./icons/assist_checked.png</file>
+        <file>./icons/english.png</file>
+        <file>./icons/chinese.png</file>
+        <file>./icons/preview.png</file>
+        <file>./icons/annotation.png</file>
+        <file>./icons/menu.png</file>
+<!--        <file>./icons/multi_question_checked.png</file>-->
+    </qresource>
+</RCC>
