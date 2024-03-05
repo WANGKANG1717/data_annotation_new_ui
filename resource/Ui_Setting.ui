@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>849</width>
-    <height>668</height>
+    <width>695</width>
+    <height>503</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -41,7 +41,7 @@
          </widget>
         </item>
         <item>
-         <widget class="LineEdit" name="LineEdit"/>
+         <widget class="LineEdit" name="LineEdit_key"/>
         </item>
         <item>
          <spacer name="horizontalSpacer">
@@ -68,7 +68,7 @@
          </widget>
         </item>
         <item>
-         <widget class="LineEdit" name="LineEdit_2"/>
+         <widget class="LineEdit" name="LineEdit_appid"/>
         </item>
         <item>
          <spacer name="horizontalSpacer_2">
@@ -108,7 +108,7 @@
          </widget>
         </item>
         <item>
-         <widget class="LineEdit" name="LineEdit_3">
+         <widget class="LineEdit" name="LineEdit_fanyi_cache_path">
           <property name="minimumSize">
            <size>
             <width>500</width>
@@ -131,7 +131,7 @@
          </spacer>
         </item>
         <item>
-         <widget class="PushButton" name="PushButton">
+         <widget class="PushButton" name="PushButton_select_cache_path">
           <property name="text">
            <string>选择文件位置</string>
           </property>
@@ -161,21 +161,21 @@
       <item>
        <layout class="QHBoxLayout" name="horizontalLayout_5">
         <item>
-         <widget class="CheckBox" name="CheckBox">
+         <widget class="CheckBox" name="CheckBox_compare_passage">
           <property name="text">
            <string>文章</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="CheckBox" name="CheckBox_3">
+         <widget class="CheckBox" name="CheckBox_compare_answer">
           <property name="text">
            <string>答案</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="CheckBox" name="CheckBox_2">
+         <widget class="CheckBox" name="CheckBox_compare_question">
           <property name="text">
            <string>问题</string>
           </property>
@@ -218,21 +218,21 @@
       <item>
        <layout class="QHBoxLayout" name="horizontalLayout_6">
         <item>
-         <widget class="CheckBox" name="CheckBox_4">
+         <widget class="CheckBox" name="CheckBox_auto_translate_passage">
           <property name="text">
            <string>文章</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="CheckBox" name="CheckBox_6">
+         <widget class="CheckBox" name="CheckBox_auto_translate_answer">
           <property name="text">
            <string>答案</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="CheckBox" name="CheckBox_5">
+         <widget class="CheckBox" name="CheckBox_auto_translate_question">
           <property name="text">
            <string>问题</string>
           </property>
@@ -272,7 +272,7 @@
       </spacer>
      </item>
      <item>
-      <widget class="PrimaryPushButton" name="PrimaryPushButton">
+      <widget class="PrimaryPushButton" name="PrimaryPushButton_save_config">
        <property name="minimumSize">
         <size>
          <width>0</width>

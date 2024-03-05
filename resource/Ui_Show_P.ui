@@ -6,14 +6,29 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>709</width>
-    <height>421</height>
+    <width>508</width>
+    <height>189</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>Form</string>
   </property>
-  <layout class="QVBoxLayout" name="verticalLayout">
+  <layout class="QVBoxLayout" name="verticalLayout" stretch="0,0,0,1">
+   <property name="spacing">
+    <number>6</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>6</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout">
      <item>
@@ -24,7 +39,7 @@
       </widget>
      </item>
      <item>
-      <widget class="BodyLabel" name="BodyLabel_5">
+      <widget class="BodyLabel" name="BodyLabel_passage_id">
        <property name="minimumSize">
         <size>
          <width>200</width>
@@ -91,7 +106,7 @@ QSpinBox::up-button,QSpinBox::down-button
       </widget>
      </item>
      <item>
-      <widget class="BodyLabel" name="BodyLabel_8">
+      <widget class="BodyLabel" name="BodyLabel_total">
        <property name="minimumSize">
         <size>
          <width>50</width>
@@ -112,6 +127,9 @@ QSpinBox::up-button,QSpinBox::down-button
     </layout>
    </item>
    <item>
+    <widget class="HorizontalSeparator" name="HorizontalSeparator"/>
+   </item>
+   <item>
     <layout class="QHBoxLayout" name="horizontalLayout_3">
      <item>
       <widget class="BodyLabel" name="BodyLabel">
@@ -121,7 +139,7 @@ QSpinBox::up-button,QSpinBox::down-button
       </widget>
      </item>
      <item>
-      <widget class="PushButton" name="PushButton_3">
+      <widget class="PushButton" name="PushButton_fanyi_passage">
        <property name="text">
         <string>翻译</string>
        </property>
@@ -146,7 +164,7 @@ QSpinBox::up-button,QSpinBox::down-button
       </spacer>
      </item>
      <item>
-      <widget class="SearchLineEdit" name="SearchLineEdit">
+      <widget class="SearchLineEdit" name="SearchLineEdit_search_passage">
        <property name="maximumSize">
         <size>
          <width>400</width>
@@ -158,7 +176,7 @@ QSpinBox::up-button,QSpinBox::down-button
     </layout>
    </item>
    <item>
-    <widget class="QTextBrowser" name="textBrowser">
+    <widget class="QTextBrowser" name="textBrowser_passage">
      <property name="minimumSize">
       <size>
        <width>0</width>
@@ -173,6 +191,11 @@ QSpinBox::up-button,QSpinBox::down-button
   <customwidget>
    <class>PushButton</class>
    <extends>QPushButton</extends>
+   <header>qfluentwidgets</header>
+  </customwidget>
+  <customwidget>
+   <class>HorizontalSeparator</class>
+   <extends>QWidget</extends>
    <header>qfluentwidgets</header>
   </customwidget>
   <customwidget>
