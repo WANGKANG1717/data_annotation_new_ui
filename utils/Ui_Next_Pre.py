@@ -14,17 +14,18 @@ from PyQt5 import QtCore, QtGui, QtWidgets
 class Ui_Form(object):
     def setupUi(self, Form):
         Form.setObjectName("Form")
-        Form.resize(527, 50)
+        Form.resize(345, 50)
         self.horizontalLayout = QtWidgets.QHBoxLayout(Form)
+        self.horizontalLayout.setContentsMargins(0, 0, 0, 0)
         self.horizontalLayout.setObjectName("horizontalLayout")
         spacerItem = QtWidgets.QSpacerItem(175, 20, QtWidgets.QSizePolicy.Expanding, QtWidgets.QSizePolicy.Minimum)
         self.horizontalLayout.addItem(spacerItem)
-        self.PushButton = PushButton(Form)
-        self.PushButton.setObjectName("PushButton")
-        self.horizontalLayout.addWidget(self.PushButton)
-        self.PushButton_2 = PushButton(Form)
-        self.PushButton_2.setObjectName("PushButton_2")
-        self.horizontalLayout.addWidget(self.PushButton_2)
+        self.PushButton_pre = PushButton(Form)
+        self.PushButton_pre.setObjectName("PushButton_pre")
+        self.horizontalLayout.addWidget(self.PushButton_pre)
+        self.PushButton_next = PushButton(Form)
+        self.PushButton_next.setObjectName("PushButton_next")
+        self.horizontalLayout.addWidget(self.PushButton_next)
         spacerItem1 = QtWidgets.QSpacerItem(328, 17, QtWidgets.QSizePolicy.Expanding, QtWidgets.QSizePolicy.Minimum)
         self.horizontalLayout.addItem(spacerItem1)
         self.horizontalLayout.setStretch(0, 1)
@@ -36,6 +37,6 @@ class Ui_Form(object):
     def retranslateUi(self, Form):
         _translate = QtCore.QCoreApplication.translate
         Form.setWindowTitle(_translate("Form", "Form"))
-        self.PushButton.setText(_translate("Form", "上一个"))
-        self.PushButton_2.setText(_translate("Form", "下一个"))
+        self.PushButton_pre.setText(_translate("Form", "上一个"))
+        self.PushButton_next.setText(_translate("Form", "下一个"))
 from qfluentwidgets import PushButton
